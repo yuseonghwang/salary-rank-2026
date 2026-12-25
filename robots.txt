@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuseonghwang.github.io/salary-rank-2026/sitemap.xml

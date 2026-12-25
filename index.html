@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026·2027 연봉 실수령액 계산기 | 내 연봉 상위 몇 % (무료)</title>
+<meta name="description" content="2026년·2027년 4대보험 요율과 국세청 근로소득 간이세액표로 월 실수령액과 공제 내역(국민연금·건강보험·장기요양·고용보험·소득세)을 계산하고, 국세청·국가데이터처 공개 통계로 전체·연령대별 연봉 상위 %를 보여 주는 무료 계산기입니다. 회원가입·설치·광고 없음.">
+<meta name="keywords" content="2027 연봉 실수령액, 2026 연봉 실수령액 계산기, 연봉 실수령액, 월급 실수령액, 4대보험 계산기, 근로소득 간이세액표, 연봉 상위 몇 퍼센트, 연봉 순위, 상위 10%, 부양가족 수, 비과세 식대">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1B5FA8">
+<link rel="canonical" href="https://yuseonghwang.github.io/salary-rank-2026/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="연봉 실수령액·상위% 계산기">
+<meta property="og:title" content="2026·2027 연봉 실수령액 계산기 | 내 연봉 상위 몇 % (무료)">
+<meta property="og:description" content="2026·2027년 4대보험 요율과 국세청 간이세액표로 월 실수령액·공제 내역을 계산하고, 국세청·국가데이터처 통계로 전체·연령대별 상위 %를 확인하세요.">
+<meta property="og:url" content="https://yuseonghwang.github.io/salary-rank-2026/">
+<meta property="og:image" content="https://yuseonghwang.github.io/salary-rank-2026/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2026·2027 연봉 실수령액·상위% 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026·2027 연봉 실수령액 계산기 | 내 연봉 상위 몇 %">
+<meta name="twitter:description" content="2026·2027년 4대보험 요율·국세청 간이세액표로 월 실수령액 계산 + 국세청·국가데이터처 통계로 전체·연령대별 상위 % 확인.">
+<meta name="twitter:image" content="https://yuseonghwang.github.io/salary-rank-2026/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231B5FA8'/%3E%3Cpath d='M7 16V8h2.4l2.6 5 2.6-5H17v8h-2.2v-4.3l-1.9 3.6h-1.8l-1.9-3.6V16z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026·2027 연봉 실수령액·상위% 계산기",
+  "url": "https://yuseonghwang.github.io/salary-rank-2026/",
+  "description": "2026년·2027년 4대보험 요율과 국세청 근로소득 간이세액표로 월 실수령액과 공제 내역을 계산하고, 국세청·국가데이터처 공개 통계로 전체·연령대별 연봉 상위 %를 보여 주는 무료 웹 계산기.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "웹 브라우저 (크롬, 엣지, 사파리, 삼성 인터넷)",
+  "browserRequirements": "JavaScript 지원 최신 브라우저",
+  "inLanguage": "ko",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "2026년·2027년 연도별 4대보험 요율 적용",
+    "연봉·월급 전환 입력과 비과세 식대 조절",
+    "부양가족 수(1~11명+)·8~20세 자녀 수에 따른 간이세액표 소득세 계산",
+    "공제 항목별 금액(국민연금·건강보험·장기요양·고용보험·소득세·지방소득세) 표시",
+    "국세청 근로소득 백분위(2024년 귀속) 기준 전체 상위 %",
+    "국가데이터처 임금근로일자리 소득(2024년) 기준 연령대별 상위 %",
+    "결과 복사·공유"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년과 2027년 계산은 무엇이 다른가요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "2027년에는 국민연금 보험료율이 9.5%에서 10%로(근로자 4.75%→5%) 오르고, 장기요양보험료율은 건강보험료의 13.14%에서 13.90%로 인상될 예정입니다(국무회의 의결, 공포 전). 건강보험료율은 7.19%로 동결됐습니다. 고용보험은 현행 근로자 0.9%로 계산하며, 공포 전 인상안(1.0%)은 '인상안 미리보기'를 켜면 반영됩니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "실수령액은 실제 월급과 얼마나 차이 나나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "매월 급여에서 원천징수하는 4대보험료(근로자 부담분)와 근로소득 간이세액표 소득세·지방소득세를 기준으로 계산합니다. 연말정산에서 반영되는 의료비·교육비·신용카드·주택자금 같은 개인별 공제는 넣지 않았고, 상여금이 몰린 달, 보험료 정산, 두루누리 지원 등에 따라 실제 금액과 수십 원에서 수만 원 차이가 날 수 있습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "부양가족 수와 자녀 수는 어떻게 넣나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "공제대상가족 수에는 본인과 배우자를 각각 1명으로 포함합니다. 혼자 사는 직장인은 1명입니다. 공제대상가족 중 8세 이상 20세 이하 자녀가 있으면 간이세액표 금액에서 1명 20,830원, 2명 45,830원, 3명 이상은 45,830원에 2명 초과 1명당 33,330원을 더한 금액을 뺍니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "연봉 상위 몇 %는 어떤 자료로 계산하나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "전체 순위는 국세청 '근로소득 백분위(천분위) 자료' 2024년 귀속(2025년 신고, 2,107만 8,535명)의 총급여 구간별 평균을 기준으로 잇고, 연령대 순위는 국가데이터처 '2024년 임금근로일자리 소득(보수) 결과'의 연령대(5세 단위)별 월 보수 구간 분포를 기준으로 계산합니다. 두 자료 모두 세전·비과세 제외 기준이라 입력한 연봉에서 비과세 식대를 뺀 금액으로 비교합니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 요율은 모두 확정됐나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 25일 기준으로 국민연금 10%는 국민연금법 부칙으로 확정, 건강보험 7.19% 동결은 건강보험정책심의위원회 의결로 확정됐습니다. 장기요양 13.90%(0.9994%)는 국무회의 의결 후 공포 전이며, 고용보험 실업급여 2.0%(근로자 1.0%)는 정부안으로 공포 전입니다. 그래서 고용보험은 현행 0.9%로 계산하고 인상안은 선택으로 반영했습니다. 2027년 근로소득 간이세액표는 아직 공표 전이라 2026년 2월 개정표로 계산합니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 연봉이 서버로 전송되나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 계산은 사용하는 기기의 브라우저 안에서만 처리되며, 입력값을 저장하거나 외부로 보내지 않습니다. 광고나 추적 스크립트도 없습니다."}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="wrap">
+    <p class="eyebrow">무료 · 설치 없음 · 서버 전송 없음</p>
+    <h1>2026·2027 연봉 실수령액 계산기</h1>
+    <p class="sub">4대보험·소득세 공제를 한눈에 보고, <strong>내 연봉이 상위 몇 %</strong>인지도 확인해 보세요.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="card" aria-labelledby="h-input">
+    <h2 id="h-input" class="card-title">내 연봉 입력</h2>
+
+    <div class="field">
+      <span class="label" id="lbl-year">기준 연도</span>
+      <div class="seg" role="group" aria-labelledby="lbl-year">
+        <button type="button" class="seg-btn" id="year2026" data-year="2026" aria-pressed="false">2026년</button>
+        <button type="button" class="seg-btn" id="year2027" data-year="2027" aria-pressed="true">2027년</button>
+      </div>
+      <p class="hint" id="yearNote"></p>
+    </div>
+
+    <div class="field">
+      <span class="label" id="lbl-mode">입력 기준</span>
+      <div class="seg" role="group" aria-labelledby="lbl-mode">
+        <button type="button" class="seg-btn" id="modeAnnual" aria-pressed="true">연봉</button>
+        <button type="button" class="seg-btn" id="modeMonthly" aria-pressed="false">월급</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="label" for="incomeInput" id="incomeLabel">연봉 (세전)</label>
+      <div class="input-row">
+        <input id="incomeInput" class="big-input" type="text" inputmode="numeric" autocomplete="off" value="4,800" aria-describedby="incomeHint">
+        <span class="unit">만원</span>
+      </div>
+      <p class="hint" id="incomeHint">예: 4,800 입력 → 연봉 4,800만원(월 400만원)</p>
+      <div class="chips" role="group" aria-label="빠른 선택">
+        <button type="button" class="chip preset" data-v="3000">3,000</button>
+        <button type="button" class="chip preset" data-v="4000">4,000</button>
+        <button type="button" class="chip preset" data-v="5000">5,000</button>
+        <button type="button" class="chip preset" data-v="6000">6,000</button>
+        <button type="button" class="chip preset" data-v="8000">8,000</button>
+        <button type="button" class="chip preset" data-v="10000">1억</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="label" for="nontaxInput">월 비과세 식대</label>
+      <div class="input-row">
+        <input id="nontaxInput" class="mid-input" type="text" inputmode="numeric" autocomplete="off" value="200,000" aria-describedby="nontaxHint">
+        <span class="unit">원</span>
+      </div>
+      <p class="hint" id="nontaxHint">월 20만원까지 비과세(소득세법 제12조). 0~200,000원 사이로 조절하세요.</p>
+    </div>
+
+    <div class="field-grid">
+      <div class="field">
+        <span class="label" id="lbl-family">공제대상가족 수 (본인 포함)</span>
+        <div class="stepper" role="group" aria-labelledby="lbl-family">
+          <button type="button" class="step-btn" id="familyMinus" aria-label="가족 수 줄이기">−</button>
+          <output class="step-val" id="familyVal" aria-live="polite">1</output>
+          <button type="button" class="step-btn" id="familyPlus" aria-label="가족 수 늘리기">+</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="label" id="lbl-kids">8~20세 자녀 수</span>
+        <div class="stepper" role="group" aria-labelledby="lbl-kids">
+          <button type="button" class="step-btn" id="kidsMinus" aria-label="자녀 수 줄이기">−</button>
+          <output class="step-val" id="kidsVal" aria-live="polite">0</output>
+          <button type="button" class="step-btn" id="kidsPlus" aria-label="자녀 수 늘리기">+</button>
+        </div>
+      </div>
+    </div>
+    <p class="hint" id="familyHint">본인 1명 + 배우자·부양가족을 더해 넣습니다. 8~20세 자녀는 소득세에서 한 번 더 빼 줍니다.</p>
+
+    <label class="check-row" id="empIncreaseRow" hidden>
+      <input type="checkbox" id="empIncrease">
+      <span>고용보험 인상안 미리보기 <small>(근로자 0.9% → 1.0%, 2026.12.25 기준 공포 전 정부안)</small></span>
+    </label>
+  </section>
+
+  <section class="card result-card" aria-labelledby="h-result">
+    <h2 id="h-result" class="card-title">월 실수령액</h2>
+    <p class="big-money" id="netMonthly">3,561,200원</p>
+    <p class="sub-money" id="netAnnual">연 42,734,400원 · 세전 월 4,000,000원</p>
+    <div class="stat-chips">
+      <span class="stat-chip">4대보험 <strong id="chipIns">299,840원</strong></span>
+      <span class="stat-chip">소득세+지방소득세 <strong id="chipTax">0원</strong></span>
+      <span class="stat-chip">공제율 <strong id="chipRate">0%</strong></span>
+    </div>
+    <p class="rate-note" id="rateNote"></p>
+
+    <div class="table-wrap">
+      <table class="deduct-table">
+        <caption class="sr-only">공제 항목별 월·연 금액</caption>
+        <thead>
+          <tr><th scope="col">공제 항목</th><th scope="col" class="num">월</th><th scope="col" class="num">연</th></tr>
+        </thead>
+        <tbody>
+          <tr data-key="pension"><th scope="row"><span class="row-name">국민연금</span><span class="row-basis" id="basis-pension"></span></th><td class="num" id="val-pension"></td><td class="num" id="val-pension-y"></td></tr>
+          <tr data-key="health"><th scope="row"><span class="row-name">건강보험</span><span class="row-basis" id="basis-health"></span></th><td class="num" id="val-health"></td><td class="num" id="val-health-y"></td></tr>
+          <tr data-key="ltc"><th scope="row"><span class="row-name">장기요양보험</span><span class="row-basis" id="basis-ltc"></span></th><td class="num" id="val-ltc"></td><td class="num" id="val-ltc-y"></td></tr>
+          <tr data-key="emp"><th scope="row"><span class="row-name">고용보험</span><span class="row-basis" id="basis-emp"></span></th><td class="num" id="val-emp"></td><td class="num" id="val-emp-y"></td></tr>
+          <tr data-key="incometax"><th scope="row"><span class="row-name">소득세</span><span class="row-basis" id="basis-incometax"></span></th><td class="num" id="val-incometax"></td><td class="num" id="val-incometax-y"></td></tr>
+          <tr data-key="localtax"><th scope="row"><span class="row-name">지방소득세</span><span class="row-basis">소득세의 10%</span></th><td class="num" id="val-localtax"></td><td class="num" id="val-localtax-y"></td></tr>
+          <tr class="total-row" data-key="total"><th scope="row"><span class="row-name">총 공제액</span><span class="row-basis" id="basis-total"></span></th><td class="num" id="val-total"></td><td class="num" id="val-total-y"></td></tr>
+          <tr class="net-row" data-key="net"><th scope="row"><span class="row-name">실수령액</span><span class="row-basis">세전 − 총 공제</span></th><td class="num" id="val-net"></td><td class="num" id="val-net-y"></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine" id="taxableNote"></p>
+  </section>
+
+  <section class="card rank-card" aria-labelledby="h-rank">
+    <h2 id="h-rank" class="card-title">내 연봉은 상위 몇 %?</h2>
+
+    <div class="rank-block">
+      <div class="rank-head">
+        <h3>전체 직장인 기준</h3>
+        <p class="rank-pct" id="overallPct" aria-live="polite">상위 30%</p>
+      </div>
+      <div class="gauge" role="img" aria-label="전체 직장인 기준 상위 퍼센트 위치" id="overallGauge">
+        <div class="gauge-track">
+          <span class="tick" style="left:10%"></span><span class="tick" style="left:30%"></span><span class="tick" style="left:50%"></span><span class="tick" style="left:70%"></span><span class="tick" style="left:90%"></span>
+          <div class="gauge-fill" id="overallFill"></div>
+          <div class="gauge-marker" id="overallMarker"></div>
+        </div>
+        <div class="gauge-scale"><span>상위 0%</span><span>10%</span><span>30%</span><span>50%</span><span>70%</span><span>100%</span></div>
+      </div>
+      <p class="rank-sub" id="overallSub"></p>
+      <div class="table-wrap">
+        <table class="ref-table" id="overallRef">
+          <caption>국세청 근로소득 백분위(2024년 귀속) 기준선</caption>
+          <thead><tr><th scope="col">구간</th><th scope="col" class="num">총급여 기준</th><th scope="col" class="num">월 환산</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">중위(상위 50%)</th><td class="num" id="ov-50"></td><td class="num" id="ov-50m"></td></tr>
+            <tr><th scope="row">상위 30%</th><td class="num" id="ov-30"></td><td class="num" id="ov-30m"></td></tr>
+            <tr><th scope="row">상위 10%</th><td class="num" id="ov-10"></td><td class="num" id="ov-10m"></td></tr>
+            <tr><th scope="row">상위 5%</th><td class="num" id="ov-5"></td><td class="num" id="ov-5m"></td></tr>
+            <tr><th scope="row">상위 1%</th><td class="num" id="ov-1"></td><td class="num" id="ov-1m"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rank-block">
+      <div class="rank-head">
+        <label class="rank-age-label" for="ageSelect">연령대 선택</label>
+        <p class="rank-pct" id="agePct" aria-live="polite">상위 41%</p>
+      </div>
+      <div class="select-row">
+        <select id="ageSelect" aria-describedby="ageNote">
+          <option value="1">19세 이하</option>
+          <option value="2">20~24세</option>
+          <option value="3" selected>25~29세</option>
+          <option value="4">30~34세</option>
+          <option value="5">35~39세</option>
+          <option value="6">40~44세</option>
+          <option value="7">45~49세</option>
+          <option value="8">50~54세</option>
+          <option value="9">55~59세</option>
+          <option value="10">60~64세</option>
+          <option value="11">65~69세</option>
+          <option value="12">70세 이상</option>
+        </select>
+      </div>
+      <div class="gauge" role="img" aria-label="선택한 연령대 기준 상위 퍼센트 위치" id="ageGauge">
+        <div class="gauge-track">
+          <span class="tick" style="left:10%"></span><span class="tick" style="left:30%"></span><span class="tick" style="left:50%"></span><span class="tick" style="left:70%"></span><span class="tick" style="left:90%"></span>
+          <div class="gauge-fill" id="ageFill"></div>
+          <div class="gauge-marker" id="ageMarker"></div>
+        </div>
+        <div class="gauge-scale"><span>상위 0%</span><span>10%</span><span>30%</span><span>50%</span><span>70%</span><span>100%</span></div>
+      </div>
+      <p class="rank-sub" id="ageSub"></p>
+      <div class="table-wrap">
+        <table class="ref-table" id="ageRef">
+          <caption>같은 연령대 기준선 (국가데이터처 2024년 12월 월 보수)</caption>
+          <thead><tr><th scope="col">구간</th><th scope="col" class="num">월 보수 기준</th><th scope="col" class="num">연 환산</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">중위(상위 50%)</th><td class="num" id="ag-50"></td><td class="num" id="ag-50y"></td></tr>
+            <tr><th scope="row">상위 25%</th><td class="num" id="ag-25"></td><td class="num" id="ag-25y"></td></tr>
+            <tr><th scope="row">상위 10%</th><td class="num" id="ag-10"></td><td class="num" id="ag-10y"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button type="button" class="btn-primary" id="shareBtn">결과 복사·공유</button>
+    </div>
+    <p class="fine" id="rankNote">전체 순위는 국세청 근로소득 백분위(천분위) 2024년 귀속 총급여(비과세 제외, 2,107만 8,535명) 구간 평균을 이어서 계산한 근사치이고, 연령대 순위는 국가데이터처 2024년 임금근로일자리 소득(보수) 결과의 5세 단위 월 보수 구간 분포로 계산한 근사치입니다. 중도 입·퇴사자의 급여도 포함된 통계라 1년 내내 일한 사람의 순위는 조금 다르게 볼 수도 있습니다.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-basis">
+    <h2 id="h-basis" class="card-title">계산 기준과 출처</h2>
+    <div class="table-wrap">
+      <table class="rates-table">
+        <caption>연도별 4대보험 근로자 부담 요율 (2026-12-25 확인)</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">2026년</th><th scope="col">2027년</th><th scope="col">상태(2027)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">국민연금</th><td>4.75% (총 9.5%)</td><td>5.0% (총 10%)</td><td>확정 · 국민연금법 부칙</td></tr>
+          <tr><th scope="row">건강보험</th><td>3.595% (총 7.19%)</td><td>3.595% (총 7.19%)</td><td>확정 · 동결(건정심 2026.9.8)</td></tr>
+          <tr><th scope="row">장기요양</th><td>건보료의 13.14%</td><td>건보료의 13.90%</td><td>국무회의 의결(2026.12.22) · 공포 전</td></tr>
+          <tr><th scope="row">고용보험(실업급여)</th><td>0.9%</td><td>0.9% (인상안 1.0%)</td><td>현행 0.9% · 1.0%는 공포 전 정부안</td></tr>
+          <tr><th scope="row">국민연금 기준소득월액</th><td colspan="2">41만원 ~ 659만원 (2026.7.1~2027.6.30)</td><td>2027.7 이후 고시 전</td></tr>
+          <tr><th scope="row">근로소득 간이세액표</th><td colspan="2">2026.2.27 개정 별표 2 (2026.3.1 이후 원천징수분)</td><td>2027년 표 공표 전</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="sources">
+      <li>4대사회보험 정보연계센터 모의계산(2026년 기준) — <a href="https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do" target="_blank" rel="noopener">4insure.or.kr</a></li>
+      <li>국민연금공단 — 보험료율·기준소득월액 상·하한 <a href="https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do" target="_blank" rel="noopener">nps.or.kr</a></li>
+      <li>보건복지부 — 2027년 건강보험료율 7.19% 동결, 장기요양보험료율 0.9994%(13.90%) 의결 안내</li>
+      <li>소득세법 시행령 [별표 2] 근로소득 간이세액표(개정 2026.2.27) — <a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=169798151&gubun=" target="_blank" rel="noopener">law.go.kr</a></li>
+      <li>국세청 근로소득 백분위(천분위) 자료 2024년 귀속 — <a href="https://www.data.go.kr/data/15082063/fileData.do" target="_blank" rel="noopener">data.go.kr</a></li>
+      <li>국가데이터처 「2024년 임금근로일자리 소득(보수) 결과」(2026.2.23) — <a href="https://mods.go.kr/board.es?act=view&bid=11113&list_no=443648&mid=a10301030500" target="_blank" rel="noopener">mods.go.kr</a></li>
+    </ul>
+    <p class="fine">보험료는 보험별 10원 미만을 버리고 계산합니다. 국민연금은 비과세를 뺀 월 보수를 1,000원 미만 절사한 뒤 상·하한을 적용합니다. 건강보험·고용보험의 보수월액 상·하한과 산재보험(사업주 전액 부담)은 반영하지 않았습니다. 계산 결과는 참고용이며, 실제 공제액은 회사 급여명세서와 공단 고지액을 확인하세요.</p>
+  </section>
+
+  <section class="card" aria-labelledby="h-faq">
+    <h2 id="h-faq" class="card-title">자주 묻는 질문</h2>
+    <details>
+      <summary>2026년과 2027년 계산은 무엇이 다른가요?</summary>
+      <p>2027년에는 국민연금 보험료율이 9.5%→10%(근로자 4.75%→5%), 장기요양보험료율이 건강보험료의 13.14%→13.90%(국무회의 의결, 공포 전)로 오릅니다. 건강보험료율은 7.19%로 같고, 고용보험은 현행 0.9%로 계산합니다. 1.0% 인상안은 2027년을 고르면 나타나는 ‘인상안 미리보기’로 켤 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>2027년 요율은 확정된 건가요?</summary>
+      <p>2026년 12월 25일 기준으로 국민연금 10%와 건강보험 7.19% 동결은 확정됐습니다. 장기요양 13.90%는 국무회의 의결 후 공포 전, 고용보험 1.0%는 정부안(시행령 공포 전)입니다. 국민연금 기준소득월액 상한은 2027년 6월까지 659만원이 적용되고, 2027년 7월 이후 구간은 아직 고시 전이라 같은 값을 썼습니다. 2027년 간이세액표는 공표 전이라 2026년 2월 개정표로 계산합니다(보통 3월부터 새 표가 적용될 수 있음).</p>
+    </details>
+    <details>
+      <summary>실수령액은 얼마나 정확한가요?</summary>
+      <p>매월 원천징수하는 4대보험료(근로자 부담)와 간이세액표 소득세·지방소득세를 그대로 계산합니다. 연말정산에서 반영되는 의료비·교육비·신용카드·주택자금 공제나 상여금이 몰린 달, 보험료 정산은 반영하지 않아 실제 급여명세서와 수십 원~수만 원 차이가 날 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>부양가족 수와 자녀 수는 어떻게 세나요?</summary>
+      <p>공제대상가족 수에는 본인과 배우자를 각각 1명으로 포함합니다(혼자면 1명). 그중 8세 이상 20세 이하 자녀가 있으면 1명 20,830원, 2명 45,830원, 3명 이상은 45,830원 + 2명 초과 1명당 33,330원을 간이세액표 소득세에서 뺍니다. 가족 수가 11명을 넘으면 10명·11명 세액의 차이만큼 1명당 더 뺍니다.</p>
+    </details>
+    <details>
+      <summary>‘상위 몇 %’는 어떻게 구했나요?</summary>
+      <p>전체 순위는 국세청 ‘근로소득 백분위(천분위) 자료’ 2024년 귀속(2,107만 8,535명)의 109개 구간별 1인 평균 총급여를 구간 중앙 순위에 놓고 이어서 계산했습니다. 연령대 순위는 국가데이터처 ‘2024년 임금근로일자리 소득(보수) 결과’의 5세 단위 연령대별 월 보수 구간 분포(10구간)를 같은 방식으로 계산했습니다. 국세청은 구간 경계가 아니라 구간 평균을 공개하므로 소수점 아래는 근사치입니다.</p>
+    </details>
+    <details>
+      <summary>입력한 금액이 서버로 전송되나요?</summary>
+      <p>아니요. 모든 계산은 내 브라우저 안에서만 처리되고 서버·광고·추적 스크립트가 없습니다. 페이지를 닫으면 입력값도 남지 않습니다.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>입력한 금액은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    <p>기준 확인일 2026-12-25 · 2027년 일부 요율은 확정 전(앱 안에 표시) · 참고용 계산기</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/data-tax2026.js"></script>
+<script src="js/data-rank-nts.js"></script>
+<script src="js/data-rank-age.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
